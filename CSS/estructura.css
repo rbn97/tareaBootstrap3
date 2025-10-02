@@ -1,0 +1,100 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;
+}
+.padre{
+    background-color: black;
+    display: grid;
+    grid-gap: 1px;
+    grid-template-columns: 7fr 2fr;
+    grid-template-rows: 1fr 10fr 1fr;
+    height: 100vh;
+}
+.padre .menu{
+    grid-column: 1/3;
+    grid-row: 1/2;
+}
+.padre .contenido{
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.padre .ads{
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+.padre .pie{
+    grid-column: 1/3;
+    grid-row: 3/4;
+}
+
+/* alineacion */
+.contenido, .ads, .pie{
+    display: flex;
+    color: white;
+}
+.pie, .ads{
+    justify-content: center;
+    align-items: center;
+}
+.contenido{
+    padding: 20px 0px 0px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* fondos */
+.contenidop{
+    background: linear-gradient(#054ebb, #9fbfee);   
+}
+.adsp{
+    background-color: #f34b4b;
+}
+.piep{
+    background-color: #313131;
+}
+.contenidot{
+    background: linear-gradient(#6815b6, #d0ceee);   
+}
+.adst{
+    background-color: #9fbfee;
+}
+.piet{
+    background-color: #313131;
+}
+.contenidoh{
+    background: linear-gradient(#e06907, #f8c296);   
+}
+.adsh{
+    background-color: #7b72a0;
+}
+.pieh{
+    background-color: #313131;
+}
+.contenidoc{
+    background-color: #1791e2;
+}
+.adsc{
+    background-color: #74dd54;
+}
+.piec{
+    background-color: #313131;    
+}
+/* carrusel */
+#carouselExampleControls{
+    width: 400px;
+}
+#carouselExampleCaptions{
+    width: 400px;
+}
+#carouselExampleDark{
+    width: 400px;
+}
+/* imagen carrusel 2 y 3 */
+#imagen{
+    opacity: 0.5;
+}
+/* card costumbresh */
+.card{
+    color: black;
+}
